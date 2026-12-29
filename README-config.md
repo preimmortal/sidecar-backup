@@ -191,6 +191,16 @@ sql:       []map
 ```
 * There are currently no options to be specified for sql
 
+Paths may contain spaces. Use ordinary YAML strings without adding shell
+quotes or escaping the spaces.
+
+```yaml
+sql:
+  - name: media
+    source: "/data/Media Library/library.db"
+    dest: "/backup/Media Library/library.db"
+    enable: true
+```
 
 [1]: https://yaml.org/spec/1.2.2/
 [2]: https://github.com/zloylos/grsync
